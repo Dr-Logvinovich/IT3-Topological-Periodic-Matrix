@@ -1,6 +1,10 @@
 # IT³ Topological Periodic Matrix (86 ↔ 86 Symmetry, Z = 172 Ceiling) & Z = 119 / 120 Superheavy Alpha-Cascade Suite
 
 <p align="center">
+  <a href="https://dr-logvinovich.github.io/IT3-Topological-Periodic-Matrix/it3_studio_v18_3_logvinovich_perez.html"><img src="https://img.shields.io/badge/🚀_LIVE_INTERACTIVE_STUDIO_v18.3-Launch_in_Browser_(GitHub_Pages)-00E5FF?style=for-the-badge" alt="Launch IT3 Interactive Web Studio v18.3"/></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Dr-Logvinovich/IT3-Topological-Periodic-Matrix/actions"><img src="https://github.com/Dr-Logvinovich/IT3-Topological-Periodic-Matrix/actions/workflows/ci.yml/badge.svg" alt="IT3 Level-A Mathematical Audit"/></a>
   <a href="https://github.com/Dr-Logvinovich/round-square"><img src="https://img.shields.io/badge/Upstream_Proof_(Yang--Mills_Mass_Gap)-Dr--Logvinovich%2Fround--square-9C27B0" alt="Yang-Mills Mass Gap Repository"/></a>
   <a href="https://doi.org/10.5281/zenodo.22655608"><img src="https://img.shields.io/badge/Zenodo_DOI_(86↔86_Symmetry)-10.5281%2Fzenodo.22655608-00E5FF" alt="Zenodo DOI 86-86"/></a>
@@ -12,7 +16,7 @@
 </p>
 
 <p align="center">
-  <b>Official Open-Science Repository: Parameter-Free Spectral-Geometric Theory of the 172-Element Periodic System, Superheavy Elements Z = 119 (Ununennium) &amp; Z = 120 (Unbinilium) Z-Rail Geometry, and the Three-Register Vacuum Finite-State Machine (Z, N, M).</b>
+  <b>Official Open-Science Repository: Parameter-Free Spectral-Geometric Theory of the 172-Element Periodic System, Superheavy Elements Z = 119 (Ununennium) &amp; Z = 120 (Unbinilium) Z-Rail Geometry, Three-Register Vacuum Finite-State Machine (Z, N, M), and the Zero-Install Interactive Web Studio v18.3.</b>
 </p>
 
 **Authors:**
@@ -24,6 +28,42 @@
 <p align="center">
   <img src="IT3_Bicone_Matrix_FIXED.png" alt="The IT3 Topological Periodic Matrix: 172-Layer Wave-Pixel Bicone, 86-86 Capacity Symmetry, and Z=119, 120 Superheavy Elements" width="100%"/>
 </p>
+
+---
+
+## 🌐 Live Interactive Web Studio v18.3 (Zero-Install · GitHub Pages)
+
+Explore the entire 172-element IT³ Topological Periodic Matrix, 3D 43-FCC crystal, superheavy $\alpha$-decay rails, Fano-Week compiler, 16-bit Vacuum ROM `0xE100`, Perez Hourglass, and exact 8D Minkowski determinant arithmetic directly in your browser — **zero installation, zero external CDNs, zero RNG (`p = 0`), single self-contained HTML file (`it3_studio_v18_3_logvinovich_perez.html`)**:
+
+<p align="center">
+  <a href="https://dr-logvinovich.github.io/IT3-Topological-Periodic-Matrix/it3_studio_v18_3_logvinovich_perez.html">
+    <b>▶ OPEN LIVE STUDIO: <code>https://dr-logvinovich.github.io/IT3-Topological-Periodic-Matrix/it3_studio_v18_3_logvinovich_perez.html</code></b>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dr-logvinovich.github.io/IT3-Topological-Periodic-Matrix/it3_studio_v18_3_logvinovich_perez.html">
+    <img src="Screenshot/scren_matrix.png" alt="IT3 Topological Periodic Matrix & WavePixel Studio v18.3 — Interactive Web Interface (Logvinovich & Perez)" width="100%"/>
+  </a>
+</p>
+
+### 7 Interactive Scientific Modules Built Into `it3_studio_v18_3_logvinovich_perez.html`
+
+| Tab | Module Name | Interactive Visualizations, Engines &amp; Mathematical Tools |
+| :-: | :--- | :--- |
+| **I** | **Bicone Matrix (`Z = 1..172`)** | Full 12-floor ($S_0 \dots S_{11}$) wave-pixel periodic matrix separating solid known elements ($Z \le 118$) and dashed predicted superheavy states ($Z = 119..172$) across the **Relativistic Equator (`Z = 86.5`, Edge `86\|87 → 0xAD`)**. Includes **Fig. 2 Symbols / Fig. 1 Index** switch, animated SVG **Mirror Link $F(Z)$**, live **$\alpha$-Path Overlay**, **8 instant filters** (*Facing Pairs*, *Central Cell 85–88*, *Even/Odd $\alpha$-Rails*, *REE*, *114/120/126*, *Landmarks*), and a sticky **Topological &amp; Binary State Inspector** ($\Psi = |S_n, \Lambda, \mu\rangle$, $O_h$ irrep, $W_N$, $W_e$, 8-bit LEDs, EC detour hints, one-click `Jump F(Z)` &amp; `Launch α-Cascade`). |
+| **II** | **3D Bicone &amp; 43-FCC Crystal** | Real-time 60 FPS HTML5 Canvas 3D engine (pointer drag rotation, scroll zoom, `ISO`/`TOP`/`SIDE` presets, Fullscreen `F`) rendering all 172 nested spheres on 12 floors, parallax starfield, bicone nappes wireframe, **43-cell FCC lattice rings** ($172 = 43 \times 4$, Kepler $k = \pi/\sqrt{18}$), **Vacuum Knot $T(103, 3)$**, neon travelling signal **`✦ FLOW`**, live **`⚡ 3D α-PATH`** descent trajectory, equatorial mirror beam, hover tooltips, and click-to-inspect telemetry. |
+| **III** | **α-Rails &amp; Transmutation Lab** | Full **Interactive $\alpha$-Cascade Engine** with presets (`298Ubn`, `297Uue`, `294Og`, `282Cn`, `250Cm`, `426E172`, `238U`), live **`EC/β⁺` Parity Rail Switch**, play/step scrubber, explicit parity/neutron halt indicator, clickable **Dual-Rail Even vs. Odd Comparator** highlighting Diode closures $E \in \{54, 86, 118\}$, **Radix Audit (Base 2..16)** + live **Global $\text{ATFI}^2$ Histogram ($Z = 2..172$)**, filterable **Binary Audit Table** with **`📋 MD`** Markdown export, and **Custom Transmutation &amp; 172-Bit Prefix-Mask Lab** (8-bit XOR ALU, nucleon split enumerator, e.g. `208Pb → 197Au`). |
+| **IV** | **Fano Compiler &amp; ROM `0xE100`** | Clickable **Fano Plane** visualizing the 7 nonzero vectors of $\mathbb{F}_2^3$ (click any 2 nodes to multiply radicals via XOR or square-compile to `000₂`), **Squareclass Radical Compiler** demonstrating Kummer Wall halts ($\sqrt{13} \notin K$) vs. allowed higher modes ($\sqrt{15}, \sqrt{30} \in K$), **Rank-3 Prime Triple Optimality Tester** (Theorem 3.6), clickable **16-Bit Vacuum ROM LEDs (`0xE100 = 57,600 = 240²`)** with dynamic hex nibble readout and `↺ Reset 0xE100`, plus the **Equator Optical $\pi$-Phase Shift (`86 ⊕ 1 = 87`)** and Central FCC Cell (`85..88`, checksum `346 = 0x15A`) audit. |
+| **V** | **Hourglass &amp; $T^3$ Optics** | Interactive **Perez Hourglass / Subtractive Pascal Triangle** (*Mod-2 Sierpinski*, *Signed Values*, *Row Balance $\Sigma = 2$*, adjustable depth `N = 6..24`), **Lichtenberg Compression** ($L_6 = 21, L_8 = 85$), **Discrete $T^3(1, \sqrt{2}, \sqrt{3})$ Photon Spectrum &amp; $H_2$ Bond Bridge** ($T_{\min} = Ry/3 \approx 4.535\text{ eV}$, $1.3\%$ of $D_0(H_2)$) with Wilson holonomy $\langle n, m \rangle$, **$O_h$ Hybridization Angles** ($sp, sp^2, sp^3, 90^\circ$), and **Ionic Closure Repair &amp; $1e^-$ Spectral Hop Lab** (`NaCl`, `MgO`, `LiF`, `KBr`, $\operatorname{wt}(M \oplus M') = 2$). |
+| **VI** | **Ledger, Firewall &amp; Moonshine** | **Interactive Numerology Firewall Scanner** testing pool expression coverage over `[2..256]` (strict Level A vs. Level C separation), **Vacuum Knot $E(N)$** variational minimum plot isolating prime $N = 103$, live **Superheavy Density Calculator $\rho(Z)$** (`71 pm → 246.0 g/cm³` vs. `130 pm → 40.1 g/cm³`), **Strong/EM Magic Shift Table** ($\Sigma - M = \pm 2^k$) &amp; $Z = 126$ Saturation Trap, **Heegner-Kummer / Moonshine-Golay Closure** ($43 = \min(\mathcal{H} \setminus \mathcal{S}_M)$), **5 Explicit Falsification Bets**, and the full **28/28 Runtime Level-A Ledger**. |
+| **VII** | **Determinant $\Delta_K$ &amp; 8D Math** | Clickable **$8 \times 8$ Trace Gram Matrix $\operatorname{Tr}(b_i b_j)$ &amp; 8D Minkowski Embedding $\sigma_j(b_i)$** (with row-level Galois conjugates, norms, and degenerate-generator guard), exact **`BigInt` Field Discriminant $\Delta_K$ &amp; Order Index $[\mathcal{O}_K : \mathcal{O}_0]$** calculator for any rank-3 field $\mathbb{Q}(\sqrt{p_1},\sqrt{p_2},\sqrt{p_3})$ (including Theorem F/F' honesty audit: kissing $= 2$, $\gamma \approx 0.5164 \neq 2$), **Interactive Determinant $\det(A)$ Lab** ($2\times 2, 3\times 3, 4\times 4$) with Gaussian elimination, **Row-1 Laplace Cofactor Expansion**, exact **$A^{-1}$**, **Transpose $A^\top$**, **`📋 LaTeX`** export, and **Coupled Pythagorean Cascade + Nested Bicone Spheres** diagram ($r = (\sqrt{2}+\sqrt{3}-\sqrt{5})/2$). |
+
+### Built-In Studio Controls, Self-Verification &amp; Export Pipeline
+- **Runtime Self-Test Ledger (`28/28 PASS`) + Synchronous FIPS 180-4 SHA-256 Seal:** On every page load, the browser independently executes **22 Level-A constructive proofs (`A01–A22`)** and **6 Refuted Anti-Claim Regression Guards** and seals the result with an in-browser SHA-256 hash (click the green `SELF-TEST 28/28 PASS` badge to inspect every proof).
+- **7-Act `⚡ SHOCK DEMO`:** One-click automated guided tour across all 7 modules with live synchronized captions.
+- **Publication-Grade Exporters:** **`📷 PNG`** (1400×860 composite vector/canvas poster), **`⏺ REC`** (1280×720 WebM cinema video recorder), **`⬇ JSON / CSV`** (all 172 coordinates + 28/28 SHA-256 proofs), **`📋 MD`** (Markdown cascade tables), and **`📋 LaTeX`** (`\begin{vmatrix}...\end{vmatrix}` determinant blocks).
+- **Bilingual (`EN ↔ RU`) &amp; Keyboard Navigation:** Instant English/Russian switch plus hotkeys `1–7` (tabs), `Space` (3D auto-rotate), `F` (3D fullscreen), `D` (Shock Demo), `P` (PNG), `V` (REC), `Esc` (close modals).
 
 ---
 
@@ -149,13 +189,13 @@ Because <i>F</i>(<i>Z</i>) preserves the <i>O<sub>h</sub></i> block &Lambda;, in
 
 ---
 
-## 🖥️ Interactive Software Showcase: IT³-WavePixel v3.1 Desktop Suite (4 Tabs)
+## 🖥️ Interactive Desktop Suite: IT³-WavePixel PyQt6 (`it3_wavepixel_pyqt6_suite.py`)
 
-The repository includes the hardened desktop and CLI software suite **<code>it3_wavepixel_pyqt6_suite.py</code> (v3.1)**. Below is a complete visual walkthrough of all four interactive analytical tabs.
+Alongside the zero-install HTML Web Studio v18.3, the repository includes the hardened desktop and CLI software suite **<code>it3_wavepixel_pyqt6_suite.py</code>**. Below is a visual walkthrough of the primary analytical tabs.
 
 ### Tab 1: Sci-Fi HUD Telemetry — TFI / ATFI Friction Landscape &amp; 8-Bit Hardware Register Trace
 <p align="center">
-  <img src="Screenshot/scrin-1.png" alt="Tab 1: IT3-WavePixel v3.1 HUD Telemetry for 298Ubn (Z=120) to 222Pb (Z=82)" width="100%"/>
+  <img src="Screenshot/scrin-1.png" alt="Tab 1: IT3-WavePixel HUD Telemetry for 298Ubn (Z=120) to 222Pb (Z=82)" width="100%"/>
 </p>
 
 - **Top Panel (Alpha-Cascade Engine Landscape):** Plots the discrete 2-adic binary friction <code>TFI = wt(Z XOR Z')</code> (cyan curve) alongside the continuous toroidal metric norm <code>ATFI on T³(1, &radic;2, &radic;3)</code> (amber dashed curve) for the 19-step even-rail cascade <code>298Ubn (Z=120) &rarr; 222Pb (Z=82)</code>. Pink markers automatically flag every domain wall and spontaneous fission barrier where <code>TFI &ge; 3</code>: <code>Ubn&rarr;Og (TFI=3)</code>, <code>Cn&rarr;Ds (TFI=4, 6d¹⁰ SF bottleneck)</code>, <code>Rf&rarr;No (TFI=3, 6d/5f SF wall)</code>, <code>Cm&rarr;Pu (TFI=5, deep 5f spike with ATFI=0)</code>, and <code>Ra&rarr;Rn (TFI=3, Relativistic Equator diode)</code>.
@@ -197,9 +237,9 @@ The repository includes the hardened desktop and CLI software suite **<code>it3_
 
 ---
 
-## 🧮 Load-Bearing Level-A Mathematical Theorems Verified at Runtime (23/23 Checks)
+## 🧮 Load-Bearing Level-A Mathematical Theorems Verified at Runtime (26/26 CLI · 28/28 Web Studio)
 
-Every execution of <code>python3 it3_wavepixel_pyqt6_suite.py --self-test</code> runs a self-counting SHA-256 verification ledger across **17 constructive Level-A theorems (<code>A01–A17</code>)** and **6 regression anti-tests (<code>REFUTED</code>)**:
+Both the Python verification engine (`python3 it3_wavepixel_pyqt6_suite.py --self-test`) and the browser-based **Web Studio v18.3** execute self-counting SHA-256 verification ledgers covering constructive Level-A theorems (`A01–A22`) and **6 regression anti-tests (`REFUTED`)**:
 
 1. **<code>A01</code> — Palindromic Capacity Law &amp; Ogg-FCC Closure:**
    With <code>&kappa;(n) = min(n, 11&minus;n)</code> and <code>q<sub>n</sub> = &lfloor;(&kappa;(n)+3)/2&rfloor;</code>, the classical half-sum of squared radii is <code>1² + 2² + 2² + 3² + 3² + 4² = 43</code> (the first Heegner prime outside the Monster group supersingular set), and the total capacity is <code>&Sigma; C(n) = 172 = 86 &lt;&lt; 1 = 43 &lt;&lt; 2</code>.
@@ -218,12 +258,12 @@ Every execution of <code>python3 it3_wavepixel_pyqt6_suite.py --self-test</code>
    - **Low-digit borrow (<code>l &lt; m</code>):** <code>borrow(N, b) = S&middot;H(H&minus;1)/2 + H((b&minus;1)(L+1) &minus; L(L+1)/2)</code> &rarr; **<code>6570</code>** for <code>N=172, b=16</code>.
    - **High-digit shift without borrow (<code>l &ge; m, K &gt; 0</code>):** <code>high(N, b) = (S+b)&middot;H(H&minus;1)/2 + H(L+1)(L+2)/2</code> &rarr; **<code>7030</code>** for <code>N=172, b=16</code> (**<code>6873</code>** strict pairs with <code>k &lt; Z</code>).
    - **Quiet local subtraction (<code>H' = H</code>):** <code>quiet(N, b) = S&middot;H + L(L+1)/2</code> &rarr; **<code>1278</code>** for <code>N=172, b=16</code>.
-7. **<code>A08</code> — Squareclass Compiler, Fano Discriminants, Subtractive Pascal &amp; Heegner Mod 24:**
-   Squarefree divisors of 30 are <code>{1, 2, 3, 5, 6, 10, 15, 30}</code> with multiplication isomorphic to 3-bit XOR; <code>8&middot;12&middot;5&middot;24&middot;40&middot;60&middot;120 = 2¹⁶3⁴5⁴ = 3,317,760,000 = 57,600² = 0xE100²</code>; subtractive Pascal rows have constant sum <code>2</code> and Lucas parity; Lichtenberg numbers satisfy <code>L₆ = 21, 2L₆+1 = 43, L₈ = 85</code>; Heegner primes <code>{19, 43, 67, 163}</code> all satisfy <code>p &equiv; 19 (mod 24)</code>.
+7. **<code>A08 &amp; A21–A22</code> — Squareclass Compiler, Exact 8×8 Determinant $\Delta_K$, Subtractive Pascal &amp; Inradius:**
+   Squarefree divisors of 30 are <code>{1, 2, 3, 5, 6, 10, 15, 30}</code> with multiplication isomorphic to 3-bit XOR; <code>8&middot;12&middot;5&middot;24&middot;40&middot;60&middot;120 = 2¹⁶3⁴5⁴ = 3,317,760,000 = 57,600² = 0xE100²</code>; naive trace determinant <code>det(Tr) = 64²&middot;&Delta;<sub>K</sub></code> and 8D embedding <code>|det(&Sigma;)| = 3,686,400</code>; coupled Pythagorean inradius <code>r = (&radic;2 + &radic;3 &minus; &radic;5)/2 &approx; 0.455098</code>; subtractive Pascal rows have constant sum <code>2</code> and Lucas parity; Lichtenberg numbers satisfy <code>L₆ = 21, 2L₆+1 = 43, L₈ = 85</code>; Heegner primes <code>{19, 43, 67, 163}</code> all satisfy <code>p &equiv; 19 (mod 24)</code>.
 8. **<code>A09–A11</code> — Exact <code>&alpha; + EC</code> Reachability Theorem (100,750 DFS Pairs) &amp; Strict Parser:**
    A chain of <code>&alpha;</code> (<code>&Delta;Z = &minus;2, &Delta;A = &minus;4, &Delta;I = 0</code>) and <code>EC</code> (<code>&Delta;Z = &minus;1, &Delta;A = 0, &Delta;I = +2</code>) steps exists iff <code>&Delta;A &ge; 0</code>, <code>4 | &Delta;A</code>, <code>n<sub>EC</sub> = &Delta;Z &minus; &Delta;A/2 &ge; 0</code>, and <code>A₂ &ge; Z₂</code>. Proves why <code>238U (I=54) &rarr; 206Pb (I=42)</code> is unreachable without <code>&beta;⁻</code> decay and halts at <code>218Pb</code> under pure <code>&alpha;</code>.
-9. **<code>A13–A17</code> — Minkowski Trace Form, FCC Cancellation Lemma, Radix Scan &amp; Hardware Guards:**
-   Verifies the Minkowski trace quadratic form minimum, FCC packing cancellation, base-2 diode specificity, and hardware exceptions (<code>RegisterOverflow</code> for <code>Z &notin; [1..172]</code>, <code>PhysicalViolation</code> for <code>N &lt; 0</code> or <code>N &lt; 2</code> before <code>&alpha;</code>-decay, and <code>PARITY RAIL</code> halt).
+9. **<code>A13–A20</code> — Minkowski Trace Form, FCC Cancellation, Radix Scan, Central Edge `0xAD` &amp; Hardware Guards:**
+   Verifies the Minkowski trace quadratic form minimum (kissing $= 2$, $\gamma \neq 2$), FCC packing cancellation, base-2 diode specificity, central edge `86|87 → 173 = 0xAD`, rank-3 optimality of `(2,3,5)`, and hardware exceptions (`RegisterOverflow`, `PhysicalViolation`, `PARITY RAIL`).
 
 ---
 
@@ -231,6 +271,7 @@ Every execution of <code>python3 it3_wavepixel_pyqt6_suite.py --self-test</code>
 
 | File / Repository | Full Title &amp; Publication Date | DOI / Link &amp; Impact | Primary Contributions |
 | :--- | :--- | :--- | :--- |
+| 🌐 <b><a href="https://dr-logvinovich.github.io/IT3-Topological-Periodic-Matrix/it3_studio_v18_3_logvinovich_perez.html"><code>it3_studio_v18_3_logvinovich_perez.html</code></a></b> | <i>IT³ Topological Periodic Matrix &amp; WavePixel Studio v18.3</i> (Interactive Browser Suite) | <a href="https://dr-logvinovich.github.io/IT3-Topological-Periodic-Matrix/it3_studio_v18_3_logvinovich_perez.html"><b>Launch Live on GitHub Pages</b></a> | 7-tab zero-install HTML5/Canvas3D web suite: 172-element bicone, 3D 43-FCC crystal, dual-rail $\alpha$-engine, Fano compiler, ROM `0xE100`, Perez Hourglass, 8D Determinant lab, and **28/28 SHA-256** self-test ledger. |
 | 🏛️ <b><a href="https://github.com/Dr-Logvinovich/round-square"><code>Dr-Logvinovich/round-square</code></a></b> | <i>The Yang–Mills Mass Gap on ℝ⁴ Is Ill-Posed, and on a Compact Constructible Manifold It Is Automatic</i> (2026) | <a href="https://github.com/Dr-Logvinovich/round-square"><code>github.com/Dr-Logvinovich/round-square</code></a> | Proves structural ill-posedness of the Yang–Mills mass gap on non-compact ℝ⁴ and automatic spectral gap generation on compact <i>M</i><sub>tot</sub> = <i>S</i>⁴ &times; <i>T</i>³ over <i>K</i> = ℚ(&radic;2, &radic;3, &radic;5). |
 | 📄 <b><a href="Math_Topology_v17.tex.pdf"><code>Math_Topology_v17.tex.pdf</code></a></b> | <i>Algebraic Origin of the 86 ↔ 86 Capacity Symmetry in the Relativistic Dirac-Fock Vacuum: Index-Theoretic Derivation, Corrected Field Arithmetic, and Complete Topological Proofs</i> (Sept 15–21, 2026) | <a href="https://doi.org/10.5281/zenodo.22655608"><code>10.5281/zenodo.22655608</code></a><br><a href="https://doi.org/10.5281/zenodo.22882422"><code>10.5281/zenodo.22882422</code></a><br><b>131,000+ Views / 4,000+ Downloads</b> | APS Toeplitz index <code>Ind(PuP)=86</code>, Laughlin spectral pump, <i>SO</i>(4,2) Madelung isomorphism, <i>Z</i> = 172 FCC closure, blind prediction of <i>Z</i> = 119/120 <i>Z</i>-rail SF bottlenecks (**published 3 days ahead of <a href="https://www.sciencedirect.com/science/article/pii/S0370269326008348"><i>Phys. Lett. B</i> S0370269326008348</a>**). |
 | 📄 <b><a href="Topologia_Logos_Perez_v3.tex.pdf"><code>Topologia_Logos_Perez_v3.tex.pdf</code></a></b> | <i>Topological Optics of Confined Light: The Fano-Week Compiler, the √13 Wall, the 16-Bit Vacuum Register, the Central Binary Edge, the Ogg Boundary, and the Algebraic Origin of Chemical Bonding</i> (Sept 28, 2026) | <a href="https://doi.org/10.5281/zenodo.23015931"><code>10.5281/zenodo.23015931</code></a><br><a href="https://doi.org/10.5281/zenodo.23018681"><code>10.5281/zenodo.23018681</code></a> | Uniqueness of <i>K</i> = ℚ(&radic;2, &radic;3, &radic;5), optimality of &radic;13 &notin; <i>K</i>, 16-bit covolume mask <code>0xE100</code>, central binary edge <code>86|87 &rarr; 173 = 0xAD</code>, exact 2-adic TFI theorem, <code>Ry/3 &approx; 4.535 eV</code> H₂ bond scale. |
@@ -238,17 +279,23 @@ Every execution of <code>python3 it3_wavepixel_pyqt6_suite.py --self-test</code>
 
 ---
 
-## 💻 Quick Start &amp; Command-Line Usage (<code>it3_wavepixel_pyqt6_suite.py</code> v3.1)
+## 💻 Quick Start: Browser Studio (Zero Install) &amp; Python Desktop / CLI Suite
+
+### Option A — Instant Browser Launch (Zero Dependencies)
+- **Online (GitHub Pages):** Open **<a href="https://dr-logvinovich.github.io/IT3-Topological-Periodic-Matrix/it3_studio_v18_3_logvinovich_perez.html">IT³ Interactive Web Studio v18.3</a>** directly in any modern desktop or mobile browser.
+- **Offline:** Download `it3_studio_v18_3_logvinovich_perez.html` and double-click it — everything (3D engine, 28/28 SHA-256 self-tests, PNG/WebM/JSON/CSV/LaTeX exports) runs 100% locally without internet access.
+
+### Option B — Python PyQt6 Desktop &amp; CLI Suite (`it3_wavepixel_pyqt6_suite.py`)
 
 1. **Clone the repository and install dependencies:**
 <pre><code>git clone https://github.com/Dr-Logvinovich/IT3-Topological-Periodic-Matrix.git
 cd IT3-Topological-Periodic-Matrix
 pip install -r requirements.txt</code></pre>
 
-2. **Launch the 4-Tab Interactive PyQt6 Desktop Suite:**
+2. **Launch the Interactive PyQt6 Desktop Suite:**
 <pre><code>python3 it3_wavepixel_pyqt6_suite.py</code></pre>
 
-3. **Run the Automated Level-A Verification Ledger &amp; Numerology Firewall (23/23 Runtime Checks):**
+3. **Run the Automated Level-A Verification Ledger &amp; Numerology Firewall:**
 <pre><code>python3 it3_wavepixel_pyqt6_suite.py --self-test --ledger IT3_ledger.json</code></pre>
 
 4. **Run Custom Element Transmutation &amp; CERN Collider Audits from the CLI:**
@@ -261,21 +308,24 @@ python3 it3_wavepixel_pyqt6_suite.py --transmute 238U 206Pb</code></pre>
 
 ---
 
-## 🇷🇺 Связь с проблемой Янга–Миллса (<a href="https://github.com/Dr-Logvinovich/round-square"><code>round-square</code></a>), методология слепого предсказания Z-рельсов и решение проблем Нобелевского уровня
+## 🇷🇺 Интерактивная веб-студия v18.3, связь с проблемой Янга–Миллса (<a href="https://github.com/Dr-Logvinovich/round-square"><code>round-square</code></a>) и методология слепого предсказания Z-рельсов
 
-В данном репозитории представлены полные аналитические доказательства, три препринта (Zenodo DOI) и верифицированный программный комплекс **IT³-WavePixel v3.1** (авторы: **В. Я. Логвинович**, Кобрин, Беларусь; **Ж.-К. Перес**, Монпелье, Франция), решающие без единого подгоночного параметра (<i>p</i> = 0) ключевые фундаментальные проблемы физики и химии:
+В данном репозитории представлены полные аналитические доказательства, три препринта (Zenodo DOI), настольный комплекс **IT³-WavePixel (PyQt6)** и новая интерактивная браузерная студия **<a href="https://dr-logvinovich.github.io/IT3-Topological-Periodic-Matrix/it3_studio_v18_3_logvinovich_perez.html">IT³ Studio v18.3 (GitHub Pages)</a>** (авторы: **В. Я. Логвинович**, Кобрин, Беларусь; **Ж.-К. Перес**, Монпелье, Франция), решающие без единого подгоночного параметра (<i>p</i> = 0) ключевые фундаментальные проблемы физики и химии:
 
-1. **Прямая логическая связка с решением проблемы массовой щели Янга–Миллса (<a href="https://github.com/Dr-Logvinovich/round-square"><code>Dr-Logvinovich/round-square</code></a>):**
+1. **Интерактивная веб-студия v18.3 прямо в браузере (Zero-Install, 7 научных модулей, 28/28 SHA-256 тестов):**
+   - **Открывается в один клик на GitHub Pages** (`it3_studio_v18_3_logvinovich_perez.html`) без Python и внешних библиотек, с мгновенным переключением языка **EN ↔ RU**, 7-актным автотуром **`⚡ SHOCK DEMO`**, записью видео **WebM 1280×720 (`⏺ REC`)**, экспортом **PNG / JSON / CSV / Markdown / LaTeX** и автоматической проверкой **28/28 доказательств** с подписью SHA-256 при каждом запуске.
+   - Включает 7 вкладок: **I. Биконическая матрица (172 элемента + зеркальные дуги $F(Z)$)**, **II. 3D Биконус, 43-ГЦК кристалл и узел $T(103,3)$**, **III. Двухрельсовый $\alpha$-компаратор, EC-переключатель и трансмутация ²⁰⁸Pb → ¹⁹⁷Au**, **IV. Кликабельная плоскость Фано и 16-битный ROM `0xE100`**, **V. Песочные часы Переса и оптика тора $T^3$ ($Ry/3 \approx 4.535\text{ эВ}$)**, **VI. Реестр 28/28, Файрвол нумерологии и Moonshine**, **VII. 8×8 матрица Грама/Минковского, точный BigInt-детерминант $\Delta_K$, разложение по Лапласу и $A^{-1}$**.
+2. **Прямая логическая связка с решением проблемы массовой щели Янга–Миллса (<a href="https://github.com/Dr-Logvinovich/round-square"><code>Dr-Logvinovich/round-square</code></a>):**
    - **Компактность как теорема, а не постулат:** Выбор компактного 7-многообразия <i>M</i><sub>tot</sub> = <i>S</i>⁴ &times; <i>T</i>³ над полем Логвиновича <i>K</i> = ℚ(&radic;2, &radic;3, &radic;5) является прямым следствием доказанной в репозитории <a href="https://github.com/Dr-Logvinovich/round-square"><code>round-square</code></a> некорректности постановки (*ill-posedness*) задачи массовой щели Янга–Миллса на некомпактном ℝ⁴ и принудительной компактификации решётки на алгебраической стене Куммера (&radic;13 &notin; <i>K</i>).
    - **Единый операторный аппарат:** Возникновение спектральной щели в калибровочных полях (по неравенству Чигера <code>&lambda;₁ &ge; h²/4 &gt; 0</code> и формуле Лихнеровича–Вайтценбёка–Фридриха <code>&lambda;₁(D<sub>A</sub>²) &ge; (7/24) min R &gt; 0</code>) и дискретный спектр атомно-ядерных оболочек описываются **одними и теми же операторами Дирака** на компактном <i>M</i><sub>tot</sub> = <i>S</i>⁴ &times; <i>T</i>³. Именно открытая спектральная щель оператора Дирака топологически защищает нечетный индекс Атьи–Патоди–Зингера **<code>Ind(PuP) = 86</code>**, делая симметрию 86 &harr; 86 и предел таблицы Менделеева <i>Z</i><sub>max</sub> = 172 неразрушимыми при любых непрерывных деформациях.
-2. **Геометрия Z-рельсов против изотопной подгонки («Фреймворк строит рельсы, ядро даёт двигатель»):**
+3. **Геометрия Z-рельсов против изотопной подгонки («Фреймворк строит рельсы, ядро даёт двигатель»):**
    - В модели IT³ индексы топологического сопротивления — дискретный 2-адический индекс <code>TFI(Z &rarr; Z&minus;2) = wt(Z &oplus; (Z&minus;2)) = &nu;₂(Z)</code> и непрерывная тороидальная норма <code>ATFI²</code> на <i>T</i>³(1, &radic;2, &radic;3) — зависят **исключительно от зарядового адреса <i>Z</i> и его координатной геометрии <code>|S<sub>n</sub>, &Lambda;, &mu;&rangle;</code>** в решётке <i>O<sub>h</sub></i>.
    - Мы **не занимаемся** эмпирической подгонкой масс конкретных изотопов <i>A</i>, энергий <i>Q</i><sub>&alpha;</sub> или параметров капельной модели. Массовые числа <i>A</i> (например, <sup>298</sup>Ubn или <sup>297</sup>Uue) выступают исключительно как бухгалтерская метка независимого нейтронного регистра <i>N = A &minus; Z</i> (при сохранении <code>I = A &minus; 2Z</code> вдоль чистого &alpha;-рельса), в то время как барьеры деления задаются самой геометрией координатной сетки <i>Z</i>.
-3. **Слепое предсказание (Blind Prediction) по Z = 119 и Z = 120 и наложение китайской работы в *Physics Letters B* спустя 3 дня:**
+4. **Слепое предсказание (Blind Prediction) по Z = 119 и Z = 120 и наложение китайской работы в *Physics Letters B* спустя 3 дня:**
    - **Этап 1 (Слепое геометрическое предсказание, 15–21 сентября 2026 г.):** В нашем препринте (<a href="https://doi.org/10.5281/zenodo.22655608">DOI: <code>10.5281/zenodo.22655608</code></a>) из чистой геометрии <i>Z</i>-рельсов (<i>p</i> = 0) было строго выведено, что цепочки &alpha;-распада элементов <i>Z</i> = 120 и <i>Z</i> = 119 проходят без бинарных волн заёма через открытый <i>p</i>-коридор <i>Z</i> = 118 &rarr; 114 (<code>TFI = 1..2</code>), но упираются в **жесткие топологические стены спонтанного деления (SF)** на **коперниции (<i>Z</i> = 112 &rarr; 110, замкнутая оболочка 6<i>d</i>¹⁰, 4-битная волна заёма <code>TFI = 4</code>, <code>ATFI² = 12</code>)** и **резерфордии/нобелии (<i>Z</i> = 104 &rarr; 102, граница исчерпания 6<i>d</i> &rarr; 5<i>f</i>¹⁴, <code>TFI = 3</code>)**.
    - **Этап 2 (Независимое наложение ядерных расчётов в *Physics Letters B* через 3 дня):** Спустя 3 дня китайские физики-ядерщики опубликовали в журнале ***Physics Letters B*** (<a href="https://www.sciencedirect.com/science/article/pii/S0370269326008348">ScienceDirect: <code>S0370269326008348</code></a>) расчёт конкуренции &alpha;-распада и спонтанного деления в пространстве изотопов (<i>Z, N</i>) методом Скирма–Хартри–Фока (SHF) + ВКБ. Их ядерно-физические расчёты **вслепую наложились ровно на те же самые узлы <i>Z</i>-решётки**: выживание &alpha;-цепочки на участке <i>Z</i> = 118 &rarr; 114 и резкие барьеры спонтанного деления на **<i>Z</i> = 112 &rarr; 110** и **<i>Z</i> = 104 &rarr; 102**.
-4. **Единый трехрегистровый автомат ядерной физики и химии (Z, N, M) и аудит трансмутации ²⁰⁸Pb → ¹⁹⁷Au в CERN:**
-   Атомное состояние формализованo как тройка регистров <code>(Z, N, M)</code>, где <i>Z</i> — аппаратный адрес ядра, <i>N</i> — нейтронный буфер деформации (<code>&Sigma;<sub>strain</sub> = Z²/A</code>), а <i>M</i> &isin; {0,1}¹⁷² — программная электронная маска с остаточным топологическим зарядом <code>Q_top(Z, M) = Z &minus; wt(M)</code>.
+5. **Единый трехрегистровый автомат ядерной физики и химии (Z, N, M) и аудит трансмутации ²⁰⁸Pb → ¹⁹⁷Au в CERN:**
+   Атомное состояние формализовано как тройка регистров <code>(Z, N, M)</code>, где <i>Z</i> — аппаратный адрес ядра, <i>N</i> — нейтронный буфер деформации (<code>&Sigma;<sub>strain</sub> = Z²/A</code>), а <i>M</i> &isin; {0,1}¹⁷² — программная электронная маска с остаточным топологическим зарядом <code>Q_top(Z, M) = Z &minus; wt(M)</code>.
 
 ---
 
